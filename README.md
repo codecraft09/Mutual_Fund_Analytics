@@ -1,26 +1,20 @@
 Project Folder Structure
-#.gitkeep is empty files
 
 Mutual_Fund_Analytics/
 │
 ├── Data/
 │ ├── Raw Data/
-│ │ |──── .gitkeep
-| | |──── #contain all 10 csv files + download nav files
-| | |──── #contain amfi_validation_summary
+│ │ ├── 10 original CSV files
+│ │ └── fetched NAV CSV files + amfi_validation_summary file
 │ └── Processed Data/
-│ |── .gitkeep
 │
 ├── Notebooks/
-│ └── .gitkeep
-| |──#conatin all day1 notebooks
-├── SQL/
-│ └── .gitkeep
-├── Dashboard/
-│ └── .gitkeep
+│ └── contain all day1 notebooks
+│
 ├── Reports/
-│ |── .gitkeep
-│ |── data_quality_report
-└── Requirements.txt
-|
+│ └── data_quality_summary.csv
+│
+├── data_ingestion.py
+├── live_nav_fetch.py
+├── Requirements.txt
 └── README.md
