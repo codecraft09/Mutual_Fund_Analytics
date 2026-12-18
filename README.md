@@ -5,19 +5,22 @@ Mutual_Fund_Analytics/
 │
 ├── Data/
 │ ├── Raw Data/
-│ │ └── .gitkeep
+│ │ |──── .gitkeep
+| | |──── #contain all 10 csv files + download nav files
+| | |──── #contain amfi_validation_summary
 │ └── Processed Data/
-│ └── .gitkeep
+│ |── .gitkeep
 │
 ├── Notebooks/
 │ └── .gitkeep
+| |──#conatin all day1 notebooks
 ├── SQL/
 │ └── .gitkeep
 ├── Dashboard/
 │ └── .gitkeep
 ├── Reports/
-│ └── .gitkeep
-│
+│ |── .gitkeep
+│ |── data_quality_report
 └── Requirements.txt
 |
 └── README.md
