@@ -4,19 +4,19 @@ Project Folder Structure
 Mutual_Fund_Analytics/
 │
 ├── Data/
-│   ├── Raw Data/
-│   │   └── .gitkeep
-│   └── Processed Data/
-│       └── .gitkeep
+│ ├── Raw Data/
+│ │ └── .gitkeep
+│ └── Processed Data/
+│ └── .gitkeep
 │
 ├── Notebooks/
-│   └── .gitkeep
+│ └── .gitkeep
 ├── SQL/
-│   └── .gitkeep
+│ └── .gitkeep
 ├── Dashboard/
-│   └── .gitkeep
+│ └── .gitkeep
 ├── Reports/
-│   └── .gitkeep
+│ └── .gitkeep
 │
 └── Requirements.txt
 |
