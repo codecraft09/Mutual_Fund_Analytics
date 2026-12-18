@@ -1,0 +1,29 @@
+DAY 1 - DATA QUALITY SUMMARY
+
+Project: Mutual Fund Data Analytics
+
+1. Total CSV datasets loaded: 10
+
+2. NAV data collected:
+   HDFC Top 100 Direct
+
+3. Additional mutual fund schemes:
+   SBI Bluechip
+   ICICI Bluechip
+   Nippon Large Cap
+   Axis Bluechip
+   Kotak Bluechip
+
+4. Fund Master:
+   Explored fund houses, categories,
+   sub-categories and risk grades.
+
+5. AMFI Code Validation:
+   Total matched codes:40
+   Total missing codes:0
+
+6. Data Quality Checks:
+   Missing values:12
+   Duplicate records:0
+
+Status: Day 1 data ingestion completed.
