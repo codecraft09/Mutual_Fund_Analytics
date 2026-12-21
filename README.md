@@ -1,20 +1,21 @@
-Project Folder Structure
-
 Mutual_Fund_Analytics/
 │
 ├── Data/
 │ ├── Raw Data/
-│ │ ├── 10 original CSV files
-│ │ └── fetched NAV CSV files + amfi_validation_summary file
 │ └── Processed Data/
+│ ├── 02_nav_history.csv
+│ ├── 08_investor_transactions.csv
+│ └── 07_scheme_performance.csv
 │
-├── Notebooks/
-│ └── contain all day1 notebooks
+├── Database/
+│ └── bluestock_mf.db
+│
+├── SQL/
+│ ├── schema.sql
+│ └── queries.sql
 │
 ├── Reports/
-│ └── data_quality_summary.csv
+│ └── sql_results/
 │
-├── data_ingestion.py
-├── live_nav_fetch.py
-├── Requirements.txt
+├── data_dictionary.md
 └── README.md
