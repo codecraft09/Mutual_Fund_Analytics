@@ -1,11 +1,9 @@
 
-from pathlib import Path
 import requests
 import pandas as pd
 
-BASE_DIR = Path(__file__).resolve().parent
-RAW_DIR = BASE_DIR / "data" / "raw"
-RAW_DIR.mkdir(parents=True, exist_ok=True)
+
+RAW_DIR = "data/processed/nav/"
 
 funds = {
     "HDFC_Top_100_Direct": "125497",
@@ -17,6 +15,7 @@ funds = {
 }
 
 for fund_name, scheme_code in funds.items():
+
     url = f"https://api.mfapi.in/mf/{scheme_code}"
 
     try:
@@ -24,6 +23,7 @@ for fund_name, scheme_code in funds.items():
         response.raise_for_status()
 
         result = response.json()
+
         metadata = result.get("meta", {})
         nav_data = result.get("data", [])
 
@@ -32,7 +32,9 @@ for fund_name, scheme_code in funds.items():
             continue
 
         df = pd.DataFrame(nav_data)
-        output_file = RAW_DIR / f"{fund_name}_NAV.csv"
+
+        output_file = RAW_DIR + fund_name + "_NAV.csv"
+
         df.to_csv(output_file, index=False)
 
         print("\nFund:", fund_name)
@@ -43,7 +45,7 @@ for fund_name, scheme_code in funds.items():
 
     except requests.RequestException as error:
         print(f"API error for {fund_name}: {error}")
+
     except (ValueError, KeyError) as error:
         print(f"Data error for {fund_name}: {error}")
 
-print("\nNAV fetching process completed.")
